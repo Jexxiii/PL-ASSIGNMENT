@@ -56,6 +56,7 @@ quantity is less than 1
 Otherwise, it is valid.
 
 Output Results:
+![Image 2025-11-25 at 20 50 05_cc6c086f](https://github.com/user-attachments/assets/a2f4580d-c536-4f5a-a3a6-a4bf8d22034b)
 
 Each order is displayed with its status (VALID/INVALID) using DBMS_OUTPUT.
 
